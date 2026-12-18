@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Beyond Earth | Science Gallery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="topbar">
+        <a href="#" class="logo">
+            <span class="logo-icon">✦</span>
+            BEYOND<span>EARTH</span>
+        </a>
+
+        <nav class="navbar">
+            <a href="#explore">Explore</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a href="#gallery" class="top-button">Discover More ↗</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="explore">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <div class="eyebrow">
+                <span class="live-dot"></span>
+                A WORLD OF DISCOVERY
+            </div>
+
+            <h1>
+                Explore the<br>
+                <span>Unknown.</span>
+            </h1>
+
+            <p>
+                From the depths of space to the science of life,
+                discover the wonders of our universe.
+            </p>
+
+            <a href="#gallery" class="hero-button">
+                Explore the Gallery <span>→</span>
+            </a>
+        </div>
+
+        <div class="hero-bottom">
+            <span>SCIENCE · SPACE · DISCOVERY</span>
+            <span>SCROLL TO EXPLORE ↓</span>
+        </div>
+
+    </section>
+
+    <!-- Introduction -->
+    <section class="intro" id="about">
+        <div>
+            <span class="section-label">THE WORLD AROUND US</span>
+            <h2>Curiosity has<br>no limits.</h2>
+        </div>
+
+        <p>
+            Discover fascinating images and information about
+            astronomy, nutrition, weather, and the technology
+            that takes humanity beyond Earth.
+        </p>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery-section" id="gallery">
+
+        <div class="gallery-heading">
+            <div>
+                <span class="section-label">THE COLLECTION</span>
+                <h2>Explore the Gallery</h2>
+            </div>
+
+            <span class="collection-count">12 DISCOVERIES</span>
+        </div>
+
+        <!-- Filters -->
+        <div class="filter-bar">
+
+            <button class="filter-btn active"
+                onclick="filterGallery('all', this)">All</button>
+
+            <button class="filter-btn"
+                onclick="filterGallery('space', this)">Space</button>
+
+            <button class="filter-btn"
+                onclick="filterGallery('science', this)">Science & Nutrition</button>
+
+            <button class="filter-btn"
+                onclick="filterGallery('weather', this)">Meteorology</button>
+
+            <button class="filter-btn"
+                onclick="filterGallery('astronaut', this)">Astronaut Equipment</button>
+
+        </div>
+
+        <!-- Search -->
+        <div class="search-box">
+            <span>⌕</span>
+            <input type="text" id="searchInput"
+                placeholder="Search the collection..."
+                oninput="searchGallery()">
+        </div>
+
+        <!-- Image Cards -->
+        <div class="gallery">
+
+            <div class="gallery-item space">
+                <div class="image-wrap">
+                    <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=900"
+                    onclick="openModal(this)" alt="Colorful galaxy">
+                    <span class="image-tag">ASTRONOMY</span>
+                </div>
+                <div class="card-info">
+                    <h3>Beyond the Stars</h3>
+                    <p>Discover distant galaxies and the mysteries of deep space.</p>
+                    <span class="card-number">01 / SPACE</span>
+                </div>
+            </div>
+
+            <div class="gallery-item space">
+                <div class="image-wrap">
+                    <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=900"
+                    onclick="openModal(this)" alt="Earth from space">
+                    <span class="image-tag">OUR PLANET</span>
+                </div>
+                <div class="card-info">
+                    <h3>Planet Earth</h3>
+                    <p>See our home planet from the perspective of space.</p>
+                    <span class="card-number">02 / SPACE</span>
+                </div>
+            </div>
+
+            <div class="gallery-item space">
+                <div class="image-wrap">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=900"
+                    onclick="openModal(this)" alt="Earth and technology">
+                    <span class="image-tag">EXPLORATION</span>
+                </div>
+                <div class="card-info">
+                    <h3>The Universe</h3>
+                    <p>Explore the incredible scale of the observable universe.</p>
+                    <span class="card-number">03 / SPACE</span>
+                </div>
+            </div>
+
+            <div class="gallery-item science">
+                <div class="image-wrap">
+                    <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900"
+                    onclick="openModal(this)" alt="Healthy nutritious food">
+                    <span class="image-tag">NUTRITION</span>
+                </div>
+                <div class="card-info">
+                    <h3>Fuel for Life</h3>
+                    <p>Explore the science behind healthy food and nutrition.</p>
+                    <span class="card-number">04 / SCIENCE</span>
+                </div>
+            </div>
+
+            <div class="gallery-item science">
+                <div class="image-wrap">
+                    <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=900"
+                    onclick="openModal(this)" alt="Science laboratory">
+                    <span class="image-tag">RESEARCH</span>
+                </div>
+                <div class="card-info">
+                    <h3>Inside the Laboratory</h3>
+                    <p>Discover experiments that help us understand our world.</p>
+                    <span class="card-number">05 / SCIENCE</span>
+                </div>
+            </div>
+
+            <div class="gallery-item science">
+                <div class="image-wrap">
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900"
+                    onclick="openModal(this)" alt="Medical science">
+                    <span class="image-tag">BIOLOGY</span>
+                </div>
+                <div class="card-info">
+                    <h3>The Human Body</h3>
+                    <p>Understand the fascinating systems that keep us alive.</p>
+                    <span class="card-number">06 / SCIENCE</span>
+                </div>
+            </div>
+
+            <div class="gallery-item weather">
+                <div class="image-wrap">
+                    <img src="https://images.unsplash.com/photo-1534088568595-a066f410bcda?w=900"
+                    onclick="openModal(this)" alt="Dramatic storm clouds">
+                    <span class="image-tag">STORMS</span>
+                </div>
+                <div class="card-info">
+                    <h3>Storm Systems</h3>
+                    <p>Explore how powerful storms form and move across Earth.</p>
+                    <span class="card-number">07 / WEATHER</span>
+                </div>
+            </div>
+
+            <div class="gallery-item weather">
+                <div class="image-wrap">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900"
+                    onclick="openModal(this)" alt="Atmospheric landscape">
+                    <span class="image-tag">CLIMATE</span>
+                </div>
+                <div class="card-info">
+                    <h3>Climate Patterns</h3>
+                    <p>Understand the changing patterns of our atmosphere.</p>
+                    <span class="card-number">08 / WEATHER</span>
+                </div>
+            </div>
+
+            <div class="gallery-item weather">
+                <div class="image-wrap">
+                    <img src="https://images.unsplash.com/photo-1514632595-4944383f2737?w=900"
+                    onclick="openModal(this)" alt="Lightning storm">
+                    <span class="image-tag">ATMOSPHERE</span>
+                </div>
+                <div class="card-info">
+                    <h3>Lightning Strikes</h3>
+                    <p>Learn about electrical activity in thunderstorms.</p>
+                    <span class="card-number">09 / WEATHER</span>
+                </div>
+            </div>
+
+            <div class="gallery-item astronaut">
+                <div class="image-wrap">
+                    <img src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=900"
+                    onclick="openModal(this)" alt="Space exploration technology">
+                    <span class="image-tag">TECHNOLOGY</span>
+                </div>
+                <div class="card-info">
+                    <h3>Space Technology</h3>
+                    <p>Explore the technology used to travel beyond Earth.</p>
+                    <span class="card-number">10 / ASTRONAUTS</span>
+                </div>
+            </div>
+
+            <div class="gallery-item astronaut">
+                <div class="image-wrap">
+                    <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?w=900"
+                    onclick="openModal(this)" alt="Rocket launch">
+                    <span class="image-tag">ROCKETS</span>
+                </div>
+                <div class="card-info">
+                    <h3>Into Orbit</h3>
+                    <p>Discover the rockets that carry humans into space.</p>
+                    <span class="card-number">11 / ASTRONAUTS</span>
+                </div>
+            </div>
+
+            <div class="gallery-item astronaut">
+                <div class="image-wrap">
+                    <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=900"
+                    onclick="openModal(this)" alt="Space station and Earth">
+                    <span class="image-tag">SPACE MISSIONS</span>
+                </div>
+                <div class="card-info">
+                    <h3>Life Beyond Earth</h3>
+                    <p>Learn how astronauts live and work in space stations.</p>
+                    <span class="card-number">12 / ASTRONAUTS</span>
+                </div>
+            </div>
+
+        </div>
+
+        <p id="noResults">No discoveries found. Try another search.</p>
+
+    </section>
+
+    <!-- Modal -->
+    <div id="myModal" class="modal" onclick="closeModal()">
+
+        <button class="close" onclick="closeModal()">×</button>
+
+        <div class="modal-inner" onclick="event.stopPropagation()">
+            <img class="modal-content" id="modalImage">
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#" class="logo">✦ BEYOND<span>EARTH</span></a>
+        <p>Exploring the extraordinary. One discovery at a time.</p>
+        <span class="copyright">SCIENCE & DISCOVERY GALLERY © 2026</span>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
